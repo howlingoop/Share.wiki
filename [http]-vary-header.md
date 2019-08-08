@@ -1,0 +1,1 @@
+https://imququ.com/post/vary-header-in-http.html
